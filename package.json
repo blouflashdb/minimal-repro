@@ -1,0 +1,12 @@
+{
+  "name": "minimal-repro",
+  "type": "module",
+  "version": "1.0.0",
+  "license": "MIT",
+  "main": "index.js",
+  "devDependencies": {
+    "@antfu/eslint-config": "^6.2.0",
+    "eslint": "^9.38.0",
+    "typescript": "^5.9.3"
+  }
+}
